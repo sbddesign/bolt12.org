@@ -4,7 +4,7 @@
         "description": "Allod is a self-custodial Lightning wallet service with BOLT 12 offers, Nostr Wallet Connect, Lightning addresses, and BIP 353 names.",
         "image": "projects/allod.svg",
         "website": "https://allod.me/",
-        "code": "https://github.com/frnandu/allod"
+        "code": "https://github.com/allodme/allod"
     },
     {
         "name": "Megalithic",
